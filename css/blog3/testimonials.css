@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.testimonials-container {
+    max-width: 1920px;
+    height: 590px;
+    background: linear-gradient(to right, #FEBB94, #FF8C49);
+}
+
+.title-txt {
+    font-size: 2rem;
+    padding-top: 90px;
+    text-align: center;
+}
+
+
+.testi-box {
+    display: none;
+}
+
+/* Карточка */
+.testimonial-card {
+    margin-top: 50px;
+    width: 363px;
+    height: 228px;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.quote-text p {
+    margin: 0;
+}
+
+.author-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 20px;
+}
+
+.author-name {
+    font-size: 1.4rem;
+    line-height: 1.3;
+}
+
+/* Слайдер */
+.slider {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.slider-wrapper {
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    gap: 40px;
+    transition: transform 0.5s ease;
+}
+
+/* Радио-кнопки */
+input[type="radio"] {
+    display: none;
+}
+
+/* Точки */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 11px;
+    margin-top: 30px;
+}
+
+.controls label {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: rgba(255, 255, 255, 0.486);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Активная точка */
+#slide1:checked~.controls label[for="slide1"],
+#slide2:checked~.controls label[for="slide2"],
+#slide3:checked~.controls label[for="slide3"],
+#slide4:checked~.controls label[for="slide4"],
+#slide5:checked~.controls label[for="slide5"] {
+    background-color: #222222;
+}

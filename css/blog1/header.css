@@ -1,0 +1,35 @@
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.img-header{
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.ul-list{
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+    margin-top: 32.5px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.btn-header{
+    font-weight: 500; 
+    font-size: 16px;
+    line-height: auto; 
+    background-color: #5375D9;
+    color:#FFFFFF;
+    border: 1px solid #000000;
+    border-radius: 25px;
+    width: 160px;
+    height: 49px;
+    margin-top: 20px;
+    margin-right: 30px;
+}

@@ -1,0 +1,64 @@
+
+.content-info3{
+    margin-top: 70px;
+}
+
+.txt-head{
+    margin-top: 10px;
+}
+
+.txt-service{
+    font-size: 2rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%;
+}
+
+.txt{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;      
+    font-size: 16px;
+    line-height: 170%;     
+    letter-spacing: 0.02em; 
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 1.7; 
+}
+
+
+.section-info5{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 40px;
+    margin-bottom: 70px;
+}
+
+
+
+/* раздел (как мы работаем)  */
+.card-info2{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card-info2{
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+.kart-info{
+    padding: 20px 20px  ;
+    width: 270px;
+    height: 393px;
+    background-color: #FEBB94;
+}
+
+.kart-bg{
+    padding: 20px 20px  ;
+    width: 270px;
+    height: 393px;
+    background-color: #EDF2FF;
+}

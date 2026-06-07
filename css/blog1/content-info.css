@@ -1,0 +1,47 @@
+
+.page-bg {
+    background-image: url(../../images/background-color.png);
+    background-repeat: no-repeat;
+}
+
+.content-info{
+    margin-top: 112px;
+    margin-left: 364px;
+}
+
+p{
+    color: 222222;
+    margin-top: 30px;
+}
+
+
+.btn-info{
+    background-color: #5375D9;
+    color:#FFFFFF;
+    border: 1px solid #000000;
+    border-radius: 35px;
+    width: 264px;
+    height: 71px;
+    margin-top: 30px;
+}
+
+.content-info{
+    display: flex;
+}
+
+.container-info{
+    margin-top: 60px;
+    padding-bottom: 78px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+}
+
+.rands{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 30px;
+}

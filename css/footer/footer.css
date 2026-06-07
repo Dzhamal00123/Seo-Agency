@@ -1,0 +1,39 @@
+.footer{
+    justify-content: center;
+    margin-top: 70px;
+    padding-top: 120px;
+    padding-bottom: 60px;
+    display: flex;
+    gap: 30px;
+   
+}
+
+footer{
+    width:1900px;
+    height: 573px;
+    background-color: #EAF0FF;
+}
+
+.title3{
+    font-family: 'Poppins', sans-serif;
+    width: 370px;
+    height: 212px;
+    font-size: 96px;
+    font-weight: black;
+    line-height: 110%;
+    font-weight: 900;
+}
+
+.accaunt-mi {
+    display: flex;
+    gap: 25px;
+}
+
+.tex-bottom{
+    display: flex;
+    margin-left: 200px;
+    padding-bottom: 120px;
+    gap: 912px;
+    width: 1530px ;
+    height: 61px;
+}

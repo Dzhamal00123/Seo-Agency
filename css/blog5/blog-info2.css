@@ -1,0 +1,142 @@
+.section-info6 {
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+    gap: 108px;
+}
+
+.btn2 {
+    margin-top: 20px;
+    background-color: #5375D9;
+    color: #FFFFFF;
+    border: 1px solid #5375D9;
+    border-radius: 35px;
+    width: 206px;
+    height: 51px;
+}
+
+/* Контейнер аккордеона */
+.accordion {
+    width: 585px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Каждый элемент аккордеона */
+.accordion-item {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Заголовок-кнопка */
+.accordion-header {
+    width: 100%;
+    background-color: #EAF0FF;
+    border: none;
+    padding: 20px 24px;
+    font-size: 21px;
+    font-weight: 600;
+    color: #222222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s ease;
+}
+
+.accordion-header:hover {
+    background: #dfe8fc;
+}
+
+/* Иконка ∨ */
+.accordion-icon {
+    font-size: 22px;
+    font-weight: 400;
+    color: #000000;
+    transition: transform 0.25s ease;
+    line-height: 1;
+}
+
+/* Активное состояние — поворот иконки */
+.accordion-item.active .accordion-icon {
+    transform: rotate(180deg);
+}
+
+/* Панель с ответом (скрыта по умолчанию) */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.33, 1, 0.68, 1);
+    background-color: #EAF0FF;
+}
+
+/* Внутреннее содержимое ответа */
+.accordion-content-inner {
+    padding: 20px;
+    background-color: #FFFFFF;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.accordion-content-inner p {
+    margin-bottom: 20px;
+}
+
+.accordion-content-inner p:last-child {
+    margin-bottom: 0;
+}
+
+.contact-info {
+    justify-content: center;
+    margin-top: 120px;
+    display: flex;
+}
+
+.p-1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;      
+    font-size: 22px;
+    line-height: 170%;     
+    letter-spacing: 0.02em; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.last-img {
+    margin-top: 120px;
+}
+
+.txt-head {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 140%;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+input {
+    border: 0;
+    border-bottom: 1px solid #BCBCBC;
+    width: 585px;
+    height: 38px;
+}
+
+.last-input {
+    height: 200px;
+    padding-bottom: 158px;
+}
+
+.txt-info3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.txt-p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 170%;
+    letter-spacing: 0.02em;
+}
